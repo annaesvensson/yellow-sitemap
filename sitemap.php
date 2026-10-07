@@ -2,13 +2,12 @@
 // Sitemap extension, https://github.com/annaesvensson/yellow-sitemap
 
 class YellowSitemap {
-    const VERSION = "1.0.3";
+    const VERSION = "1.0.4";
     public $yellow;         // access to API
     
     // Handle initialisation
     public function onLoad($yellow) {
         $this->yellow = $yellow;
-        $this->yellow->system->setDefault("sitemapLocation", "/sitemap/");
         $this->yellow->system->setDefault("sitemapXmlLocation", "/sitemap.xml");
         $this->yellow->system->setDefault("sitemapXmlMultiLanguage", "1");
         $this->yellow->system->setDefault("sitemapPaginationLimit", "30");
