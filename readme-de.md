@@ -42,7 +42,7 @@ Inhaltsdatei mit ungelisteter Seite:
 Die folgenden Einstellungen können in der Datei `system/extensions/yellow-system.ini` vorgenommen werden:
 
 `SitemapLocation` = Ort der Sitemap  
-`SitemapXmlLocation` = Ort der Sitemap als XML-Format  
+`SitemapXmlLocation` = Ort der Sitemap als maschinenlesbares XML-Format  
 `SitemapXmlMultiLanguage` = eine maschinenlesbare Sitemap für mehrsprachige Webseiten, 1 oder 0  
 `SitemapPaginationLimit` = Anzahl der Einträge pro Seite, 0 für unbegrenzt  
 

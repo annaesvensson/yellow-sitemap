@@ -42,7 +42,7 @@ Innehållsfil med olistad sida:
 Följande inställningar kan konfigureras i filen `system/extensions/yellow-system.ini`:
 
 `SitemapLocation` = plats för webbplatskartan  
-`SitemapXmlLocation` = plats för webbplatskartan som XML format  
+`SitemapXmlLocation` = plats för webbplatskartan som maskinläsbart XML format  
 `SitemapXmlMultiLanguage` = en maskinläsbar webbplatskarta för flerspråkiga webbplatser, 1 eller 0  
 `SitemapPaginationLimit` = antal inlägg att visa per sida, 0 för obegränsad  
 

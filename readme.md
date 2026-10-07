@@ -42,7 +42,7 @@ Content file with unlisted page:
 The following settings can be configured in file `system/extensions/yellow-system.ini`:
 
 `SitemapLocation` = sitemap location  
-`SitemapXmlLocation` = sitemap location as XML format  
+`SitemapXmlLocation` = sitemap location as machine readable XML format  
 `SitemapXmlMultiLanguage` = one machine readable sitemap for multi language websites, 1 or 0  
 `SitemapPaginationLimit` = number of entries to show per page, 0 for unlimited  
 
