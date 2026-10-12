@@ -14,6 +14,10 @@ Die Sitemap ist auf deiner Webseite vorhanden als `http://website/sitemap/` und 
 
 Falls du nicht willst dass eine Seite sichtbar ist, kannst du `Status: unlisted` in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf einer Seite festlegen.
 
+## Wie man eine Sitemap anpasst
+
+Du kannst das Aussehen deiner Webseite mit HTML und CSS anpassen. Das HTML für die maschinenlesbare Sitemap kann man in der Datei `system/layouts/sitemap.html` anpassen, das CSS kann man im aktuellen Theme anpassen. [Weitere Informationen zu HTML und CSS](https://datenstrom.se/de/yellow/help/how-to-customise-html-and-css). 
+
 ## Beispiele
 
 Inhaltsdatei mit Link zur Sitemap:
@@ -47,6 +51,6 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 
 Die folgenden Dateien können angepasst werden:
 
-`system/layouts/sitemap.html` = Layoutdatei für Sitemap  
+`system/layouts/sitemap.html` = Layoutdatei für maschinenlesbare Sitemap  
 
 Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

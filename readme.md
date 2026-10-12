@@ -14,6 +14,10 @@ The sitemap is available as `http://website/sitemap/` and `http://website/sitema
 
 If you don't want that a page is visible, set `Status: unlisted` in the [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page.
 
+## How to customise a sitemap
+
+You can customise the appearance of your website with HTML and CSS. The HTML for the human readable sitemap can be customised in file `system/layouts/sitemap.html`, the CSS can be customised in the current theme. [Learn more about HTML and CSS](https://datenstrom.se/yellow/help/how-to-customise-html-and-css).
+
 ## Examples
 
 Content file with link to sitemap:
@@ -47,6 +51,6 @@ The following settings can be configured in file `system/extensions/yellow-syste
 
 The following files can be customised:
 
-`system/layouts/sitemap.html` = layout file for sitemap  
+`system/layouts/sitemap.html` = layout file for human readable sitemap  
 
 Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

@@ -14,6 +14,11 @@ Webbplatskartan är tillgänglig som `http://website/sitemap/` och `http://websi
 
 Om du inte vill att en sida ska synas, ställ in `Status: unlisted` i [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på en sida.
 
+## Hur man anpassar en webbplatskarta
+
+Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för maskinläsbara webbplatskartan kan anpassas i filen `system/layouts/sitemap.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://datenstrom.se/sv/yellow/help/how-to-customise-html-and-css).
+
+
 ## Exempel
 
 Innehållsfil med länk till webbplatskarta:
@@ -47,6 +52,6 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 Följande filer kan anpassas:
 
-`system/layouts/sitemap.html` = layoutfil för webbplatskarta  
+`system/layouts/sitemap.html` = layoutfil för mänskligt läsbar webbplatskarta  
 
 Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
