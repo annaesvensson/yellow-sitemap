@@ -52,5 +52,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 The following files can be customised:
 
 `system/layouts/sitemap.html` = layout file for human readable sitemap  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

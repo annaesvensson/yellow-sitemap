@@ -53,5 +53,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 Följande filer kan anpassas:
 
 `system/layouts/sitemap.html` = layoutfil för mänskligt läsbar webbplatskarta  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

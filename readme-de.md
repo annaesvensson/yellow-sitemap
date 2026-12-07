@@ -52,5 +52,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 Die folgenden Dateien können angepasst werden:
 
 `system/layouts/sitemap.html` = Layoutdatei für maschinenlesbare Sitemap  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
