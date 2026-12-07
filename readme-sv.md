@@ -1,6 +1,6 @@
 # Sitemap 1.0.4
 
-Webbplatskarta med alla sidor. Utvecklad av Anna Svensson.
+Webbplatskarta med alla sidor. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

@@ -1,6 +1,6 @@
 # Sitemap 1.0.4
 
-Sitemap with all pages. Developed by Anna Svensson.
+Sitemap with all pages. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
